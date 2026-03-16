@@ -1,0 +1,266 @@
+.diy2-calendar-container .react-calendar {
+  width: 100% !important;
+  /* background: rgb(28 28 28) !important; */
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.125em;
+  border: none;
+  min-height: 385px;
+  background-color: transparent;
+}
+.diy2-calendar-container .react-calendar__decade-view__years__year,
+.diy2-calendar-container .react-calendar__century-view__decades__decade {
+  color: "[theme: black]" !important;
+}
+
+.diy2-calendar-container .react-calendar--doubleView {
+  width: 700px;
+}
+.diy2-calendar-container
+  .react-calendar--doubleView
+  .react-calendar__viewContainer {
+  display: flex;
+  margin: -0.5em;
+}
+.diy2-calendar-container
+  .react-calendar--doubleView
+  .react-calendar__viewContainer
+  > * {
+  width: 50%;
+  margin: 0.5em;
+}
+.diy2-calendar-container .react-calendar,
+.diy2-calendar-container .react-calendar *,
+.diy2-calendar-container .react-calendar *:before,
+.diy2-calendar-container .react-calendar *:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.diy2-calendar-container .react-calendar button {
+  margin: 0;
+  border: 0;
+  outline: none;
+  transition: all 0.5 ease-in-out;
+}
+.diy2-calendar-container .react-calendar button:enabled:hover {
+  background: #e6e6e6;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.5 ease-in-out;
+}
+
+.diy2-calendar-container .react-calendar__navigation button {
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
+  background: none;
+}
+
+.diy2-calendar-container .react-calendar__navigation button[disabled] {
+  background-color: #f0f0f0;
+}
+.diy2-calendar-container .react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase !important;
+  font-size: 0.75em;
+  font-weight: normal !important;
+  margin-bottom: 10px !important;
+}
+.diy2-calendar-container .react-calendar__month-view__weekdays__weekday {
+  font-size: calc(0.5em + 0.7vw) !important;
+  line-height: initial !important;
+  padding: 0.5em;
+}
+.diy2-calendar-container .react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+}
+.diy2-calendar-container .react-calendar__month-view__weekNumbers {
+  font-weight: bold;
+}
+.diy2-calendar-container
+  .react-calendar__month-view__weekNumbers
+  .react-calendar__tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75em;
+  padding: calc(0.75em / 0.75) calc(0.5em / 0.75);
+  color: #fff !important;
+  transition: all 0.5s ease-in-out;
+}
+
+.diy2-calendar-container .react-calendar__month-view__days__day--weekend {
+  color: #000 !important;
+}
+
+.diy2-calendar-container .react-calendar__year-view .react-calendar__tile,
+.diy2-calendar-container .react-calendar__decade-view .react-calendar__tile,
+.diy2-calendar-container .react-calendar__century-view .react-calendar__tile {
+  padding: 2em 0.5em;
+}
+.diy2-calendar-container .react-calendar__tile {
+  max-width: 100%;
+  padding: 0.75em 0.5em;
+  text-align: center;
+  background: none;
+  border-radius: 50%;
+}
+.diy2-calendar-container .react-calendar__tile:disabled {
+  background-color: none !important;
+}
+.diy2-calendar-container .react-calendar__tile:hover {
+  background: none !important;
+}
+.diy2-calendar-container
+  .react-calendar--selectRange
+  .react-calendar__tile--hover {
+  background-color: none !important;
+  border-radius: 50%;
+}
+
+/* ----------------------------------------- */
+.diy2-calendar-container .react-calendar__navigation__prev2-button,
+.diy2-calendar-container .react-calendar__navigation__next2-button {
+  display: none;
+}
+.diy2-calendar-container .react-calendar__navigation__prev-button,
+.diy2-calendar-container .react-calendar__navigation__next-button {
+  /* background: #511727 !important; */
+  background: #fff !important;
+  font-size: 21px !important;
+  color: #000 !important;
+  border-radius: 50%;
+}
+.diy2-calendar-container .react-calendar__navigation__label {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  background: none !important;
+  color: var(--calendar-text-color, "#00000") !important;
+}
+
+.diy2-calendar-container .react-calendar__navigation {
+  padding: 0.5em 1.3em !important;
+  background: var(--calendar-background-color, transparent) !important;
+  text-transform: uppercase !important;
+  height: 57px !important;
+  border-radius: var(--calendar-border-radius, 5px);
+  margin: var(--calendar-margin, auto) !important;
+  border-bottom: var(--calendar-border-bottom, 0px solid #ebebeb) !important;
+}
+.diy2-calendar-container .react-calendar__navigation button:enabled:hover,
+.diy2-calendar-container .react-calendar__navigation button:enabled:focus {
+  background-color: none !important;
+}
+
+.diy2-calendar-container .react-calendar__month-view__days {
+  display: flex;
+  flex-wrap: wrap;
+  /* row-gap: 16px; */
+}
+.diy2-calendar-container .react-calendar__month-view__days button {
+  height: 55px !important;
+}
+.diy2-calendar-container .react-calendar__month-view__days button abbr {
+  font-size: 14px;
+  font-weight: 500;
+  color: "[theme: black]";
+}
+.diy2-calendar-container
+  .react-calendar__month-view__days__day--neighboringMonth {
+  color: #cbcbcb !important;
+}
+
+.diy2-calendar-container .react-calendar__tile:enabled:hover,
+.diy2-calendar-container .react-calendar__tile:enabled:focus {
+  background-color: none !important;
+}
+.diy2-calendar-container .react-calendar__tile--now abbr {
+  border-radius: 50% !important;
+  padding: 6px !important;
+  color: "[theme: themePrimary]" !important;
+  border: 1px solid !important;
+  border-color: "[theme: themePrimary]" !important;
+  transition: all 0.5s ease-in-out;
+  font-weight: 600 !important;
+}
+.diy2-calendar-container .react-calendar__tile--hasActive {
+  background: none !important;
+}
+.diy2-calendar-container .react-calendar__tile--hasActive:enabled:hover,
+.diy2-calendar-container .react-calendar__tile--hasActive:enabled:focus {
+  background: none !important;
+}
+
+.diy2-calendar-container .react-calendar__tile--now abbr:enabled:hover,
+.diy2-calendar-container .react-calendar__tile--now abbr:enabled:focus {
+  /* background: rgb(0, 146, 0) !important; */
+  border-radius: 50% !important;
+  padding: 12px !important;
+}
+
+.diy2-calendar-container .react-calendar__tile--active {
+  background: inherit !important;
+  color: inherit !important;
+}
+/* button hover effects */
+.diy2-calendar-container .react-calendar__tile:enabled abbr:hover,
+.diy2-calendar-container .react-calendar__tile:enabled:focus abbr {
+  background: "[theme:themePrimary]" !important;
+  color: #fff !important;
+  border-radius: 50% !important;
+  padding: 6px !important;
+}
+.diy2-calendar-container .react-calendar__tile abbr:enabled:hover,
+.diy2-calendar-container .react-calendar__tile abbr:enabled:focus {
+  background: "[theme:themePrimary]" !important;
+  color: #fff !important;
+  border-radius: 50% !important;
+  padding: 12px !important;
+}
+/* button hover effects ends */
+.diy2-calendar-container .highlight abbr {
+  border-radius: 50% !important;
+  padding: 6px !important;
+  border: 1px solid;
+  border-color: "[theme:themePrimary]" !important;
+  color: "[theme: themePrimary]" !important;
+}
+
+/* //////////////----------------------------------///////////// */
+
+@media (max-width: 768px) {
+  .diy2-calendar-container {
+    width: 100% !important;
+  }
+}
+
+.diy2-calendar-container .react-calendar__navigation__arrow {
+  color: "[theme: white]" !important;
+  background-color: "[theme: themePrimary]" !important;
+  border: 2px solid !important;
+  border-color: "[theme:themePrimary]" !important;
+  font-size: 28px !important;
+  padding-bottom: 3px;
+}
+.diy2-calendar-container .react-calendar__navigation__arrow:hover {
+  background-color: "[theme: white]" !important;
+  color: "[theme: themeSecondary]" !important;
+}
+@media (max-width: 430px) {
+  .diy2-calendar-container .react-calendar__tile {
+    font-size: 12px !important;
+  }
+  .diy2-calendar-container .react-calendar {
+    min-height: 380px !important;
+  }
+}
+
+.diy2-calendar-container .react-calendar .selected {
+  background-color: "[theme: themePrimary]" !important;
+  color: "[theme: white]" !important;
+  border-radius: 50%;
+  padding: 6px;
+}

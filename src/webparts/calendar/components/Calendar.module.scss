@@ -1,0 +1,145 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+$mobile: 430px;
+.DIY2mainContainer {
+  font-size: 16px;
+  border-radius: 0 0 10px 10px;
+  .card_header {
+    .contentHeader {
+      display: flex;
+      justify-content: space-between;
+    }
+    .contentBox__heading {
+      h1 {
+        font-size: 32px; /* Larger font size for main heading */
+        font-weight: 600; /* Bold text */
+      }
+      h2 {
+        font-size: 28px; /* Slightly smaller than h1 */
+        font-weight: 600; /* Normal weight */
+      }
+      h3 {
+        font-size: 24px; /* Smaller than h2 */
+        font-weight: 600; /* Normal weight */
+      }
+      h4 {
+        font-size: 20px; /* Smaller than h3 */
+        font-weight: 600; /* Normal weight */
+      }
+      p {
+        font-size: 16px;
+        font-weight: normal;
+      }
+      .WebPartTitle {
+        padding-top: 5px;
+        margin: 0 !important;
+        color: "[theme: black]";
+      }
+    }
+    .morelinkitems {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 0;
+      gap: 10px;
+      font-size: 14px;
+      color: $ms-color-themePrimary;
+      text-decoration: none;
+    }
+
+    .showButton {
+      display: flex;
+      transition: all 0.3s ease-in-out;
+      border: 1px solid #edf0f2;
+      background-color: "[theme: white]";
+      border-radius: 3px;
+      color: "[theme: themePrimary]";
+      cursor: pointer;
+      font-weight: 600;
+      padding: 2px 8px;
+      &:hover {
+        background-color: "[theme: themePrimary]";
+        color: white;
+      }
+    }
+    .Clear {
+      display: none;
+      transition: all 0.3s ease-in-out;
+    }
+    .syncCalendar {
+      padding: 4px 14px !important;
+      background-color: "[theme: themePrimary]";
+      color: rgb(255, 255, 255);
+      &:hover {
+        background-color: "[theme: themeDarkAlt]";
+        color: #fff;
+      }
+    }
+    .datePicker {
+      display: flex;
+      color: #fff;
+      margin-right: 10px;
+      transition: all 0.3s ease-in-out;
+      border-radius: 5px;
+    }
+    .viewAllContainer {
+      display: flex;
+      cursor: pointer;
+
+      border-radius: 5px;
+      .viewAll {
+        color: "[theme: black]";
+        position: relative;
+        text-decoration: underline;
+        font-weight: 500;
+        font-size: 16px;
+        cursor: pointer;
+        text-align: center;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1.5px;
+        text-decoration-color: #5f5f5f;
+
+        &:hover {
+          // color: #fff;
+          color: "[theme: themePrimary]";
+          cursor: pointer;
+        }
+      }
+    }
+  }
+  .componentsContainer {
+    display: flex;
+    gap: 10px; // Add spacing between components
+    justify-content: space-between;
+    // padding: 15px 0 0 0;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+    .componentWrapper {
+      flex: 1 1 calc(50% - 15px); // Take half the width of the parent minus gap on large screens
+      max-width: 100%; // Prevent overflowing
+      display: flex;
+      flex-direction: column;
+      padding: 0 15px;
+      padding-right: 0;
+      margin-bottom: 10px;
+      // border-radius: 5px;
+
+      @media (max-width: 768px) {
+        flex: 1 1 100%; // Stack components on smaller screens
+      }
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .card_header {
+    justify-content: center;
+  }
+}
+.isExpired {
+  position: relative;
+  min-height: 300px;
+}

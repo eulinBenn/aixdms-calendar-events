@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "34078a0c-803b-43a7-a710-c964fb82efdd",
+  "alias": "CalendarWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "Calendar"
+      },
+      "description": {
+        "default": "Displays upcoming events with date, time, and location details. Supports calendar integration and provides quick access to event information in a clean, responsive layout."
+      },
+      "officeFabricIconFontName": "DateTime",
+      "properties": {
+        "webPartHeaderHidden": false,
+        "title": "Calendar Events",
+        "headingLevel": "h3",
+        "eventSource": "list",
+        "viewType": "Horizontal",
+        "ShowIcons": true,
+        "viewAll": true,
+        "filterEvents": "UpcomingEvents"
+      }
+    }
+  ]
+}

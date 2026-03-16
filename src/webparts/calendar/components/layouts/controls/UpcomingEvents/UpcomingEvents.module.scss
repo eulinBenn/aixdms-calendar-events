@@ -1,0 +1,321 @@
+@import "~@fluentui/react/dist/sass/References.scss";
+$medium: 768px;
+$mobile: 430px;
+html,
+body {
+  color: #7e868b;
+}
+.diy2_upcoming_events_col {
+  font-size: 16px;
+  width: 100%;
+  // background: rgb(28 28 28);
+  // min-height: 579px;
+  // margin-bottom: 10px;
+  .events_heading {
+    font-weight: 500;
+    color: "[theme: black]";
+    font-size: 16px;
+  }
+  .subHeaaderContainer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-right: 15px;
+  }
+  .showButton {
+    display: flex;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+  }
+  .Clear {
+    display: none;
+    transition: all 0.3s ease-in-out;
+  }
+  .viewAllContainer {
+    display: flex;
+    margin: 10px 0;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .events_list {
+    // margin-top: 15px;
+
+    .events {
+      background: "[theme: white]";
+      margin: 10px 0;
+      padding: 0 15px;
+      position: relative;
+      transition: all 0.3s ease-in-out;
+      min-height: 120px;
+      //border-bottom: 1px solid #edf0f2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      align-content: center;
+      justify-content: space-between;
+
+      &:hover {
+        transition: all 0.3s ease-in-out;
+
+        transition: box-shadow 0.1s;
+        box-shadow: 0 0 11px rgba(33, 33, 33, 0.2);
+      }
+    }
+    .iconTitle {
+      display: flex;
+      flex: 1 1 55%;
+      align-items: center;
+    }
+    .event_pic {
+      width: 32px;
+      height: 32px;
+      color: "[theme: themeSecondary]";
+      display: contents;
+      i {
+        // background-color: #d5d5d569;
+        padding: 5px;
+        border-radius: 5px;
+      }
+    }
+    .event_title_date {
+      width: 100%;
+      margin-left: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-content: flex-start;
+      align-items: flex-start;
+      gap: 10px;
+      a {
+        margin: 0;
+        // font-size: 16px;
+        color: "[theme: black]";
+        text-decoration: none;
+        //width: 12rem;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        display: -webkit-box;
+        overflow: hidden;
+        font-weight: 500;
+        &:hover {
+          color: "[theme:themeDarkAlt]";
+        }
+      }
+      .event_title_date_addcalendar {
+        text-transform: uppercase;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        flex-direction: column;
+        p:first-child {
+          color: #7e868b;
+          margin: 0;
+          // font-size: 16px;
+          // font-weight: 700;
+        }
+        a {
+          margin: 0;
+          // font-size: 16px;
+          color: #000000;
+          text-decoration: none;
+          &:hover {
+            color: "[theme:themeDarkAlt]";
+          }
+        }
+        .event_timing_font {
+          font-size: 14px;
+        }
+        .eventTitle {
+          margin: 0;
+          margin-top: 10px;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          line-clamp: 1;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+      }
+      .event_timing_font {
+        font-size: 14px;
+        margin: 0;
+      }
+    }
+    .event_title_date_addcalendar {
+      // text-transform: uppercase;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      flex-direction: column;
+      p:first-child {
+        color: #7e868b;
+        margin: 0;
+        // font-size: 16px;
+        // font-weight: 700;
+      }
+      a {
+        margin: 0;
+        // font-size: 16px;
+        color: #000000;
+        text-decoration: none;
+        &:hover {
+          color: "[theme:themeDarkAlt]";
+        }
+      }
+      .event_timing_font {
+        font-size: 13px;
+      }
+      .eventTitle {
+        margin: 0;
+        margin-top: 10px;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        color: "[theme: black]";
+      }
+    }
+    .AllEvents {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 10px;
+      .allEventItem {
+        border: 1px solid #edf0f2;
+        margin-top: 10px;
+        padding-bottom: 10px;
+      }
+    }
+    .add_TOoutlook {
+      font-size: inherit;
+      float: right;
+      // position: absolute;
+      // top: 25px;
+      // right: 20px;
+
+      button {
+        border-radius: 20px;
+        font-size: 13px;
+        background-color: "[theme: themePrimary]";
+        border: none;
+        padding: 8px 10px;
+        a {
+          text-decoration: none;
+          color: "[theme: white]";
+          font-weight: 700;
+          display: flex;
+          align-items: center;
+          .icon {
+            color: "[theme: white]";
+            font-weight: 900;
+          }
+        }
+        &:hover {
+          transition: all 0.3s ease-in-out;
+          background-color: "[theme: themeDark]";
+          color: #fff;
+        }
+      }
+    }
+    .noEventsFound {
+      display: flex;
+      place-content: center;
+      height: 300px;
+      place-items: center;
+    }
+  }
+  .event_ver_scroll {
+    // max-height: 380px;
+    min-height: 415px;
+    // max-height: 415px;
+    // overflow: auto;
+  }
+}
+//media query
+@media (max-width: $medium) {
+  .upcoming_events_col {
+    width: 100% !important;
+  }
+}
+@media (max-width: $mobile) {
+  .iconTitle {
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+  .upcoming_events_col {
+    font-size: 12px;
+  }
+  .event_timing_font {
+    font-size: 11px !important;
+  }
+  .event_title_date {
+    width: 100% !important;
+  }
+}
+
+// @media (min-width: 1610px) {
+//   .upcoming_events_col {
+//     .event_title_date {
+//       width: 100%;
+//       margin-left: 10px;
+//       display: flex;
+//       flex-direction: column;
+//       justify-content: space-between;
+//       align-content: flex-start;
+//       align-items: flex-start;
+//       a {
+//         margin: 0;
+//         // font-size: 16px;
+//         color: #000000;
+//         text-decoration: none;
+//         width: 8rem !important;
+//         -webkit-line-clamp: 2;
+//         line-clamp: 2;
+//         -webkit-box-orient: vertical;
+//         display: -webkit-box;
+//         overflow: hidden;
+//         &:hover {
+//           color: "[theme:themeDarkAlt]";
+//         }
+//       }
+//       .event_title_date_addcalendar {
+//         text-transform: uppercase;
+//         display: -webkit-box;
+//         display: -ms-flexbox;
+//         display: flex;
+//         flex-direction: column;
+//         p:first-child {
+//           color: #7e868b;
+//           margin: 0;
+//           // font-size: 16px;
+//           // font-weight: 700;
+//         }
+//         a {
+//           margin: 0;
+//           // font-size: 16px;
+//           color: #000000;
+//           text-decoration: none;
+//           &:hover {
+//             color: "[theme:themeDarkAlt]";
+//           }
+//         }
+//         .event_timing_font {
+//           font-size: 13px;
+//         }
+//         .eventTitle {
+//           margin: 0;
+//           margin-top: 10px;
+//           display: -webkit-box;
+//           -webkit-line-clamp: 1;
+//           line-clamp: 1;
+//           -webkit-box-orient: vertical;
+//           overflow: hidden;
+//         }
+//       }
+//       .event_timing_font {
+//         font-size: 13px;
+//         margin: 0;
+//       }
+//     }
+//   }
+// }

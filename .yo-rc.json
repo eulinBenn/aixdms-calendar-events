@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "calendar",
+    "libraryId": "fd701200-b58d-47cf-a019-0ba73032f28f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "calendar",
+    "solutionShortDescription": "calendar description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
